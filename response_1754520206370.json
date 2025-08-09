@@ -1,0 +1,2230 @@
+{
+  "symbol": "AUDNOK",
+  "final_bias": "NEUTRAL",
+  "confidence": 44.6,
+  "confidence_level": "INSUFFICIENT",
+  "signal_breakdown": {
+    "structural_analysis": {
+      "score": 60,
+      "details": "BULLISH"
+    },
+    "technical_indicators": {
+      "score": 13.2,
+      "details": {
+        "overall_bias": "BULLISH",
+        "bias_strength": 14.68449262900496,
+        "bias_distribution": {
+          "BULLISH": 2,
+          "BEARISH": 0,
+          "NEUTRAL": 3
+        },
+        "timeframe_count": 5,
+        "volatility_adjusted": true,
+        "average_volatility": 15,
+        "volatility_regime": "LOW"
+      }
+    },
+    "news_sentiment": {
+      "score": 50,
+      "details": "NEUTRAL"
+    }
+  },
+  "scoring_breakdown": {
+    "structural_points": 33,
+    "technical_points": 4.6,
+    "news_points": 5,
+    "sa_weighted": 33,
+    "ti_weighted": 4.6,
+    "ns_weighted": 5,
+    "raw_total": 42.6,
+    "disagreement_penalty": 0,
+    "risk_adjustment": 2,
+    "final_confidence": 44.6
+  },
+  "scoring_details": {
+    "structural_points": 33,
+    "technical_points": 4.6,
+    "news_points": 5,
+    "sa_weighted": 33,
+    "ti_weighted": 4.6,
+    "ns_weighted": 5,
+    "raw_total": 42.6,
+    "disagreement_penalty": 0,
+    "risk_adjustment": 2,
+    "final_confidence": 44.6
+  },
+  "execution_plan": {
+    "symbol": "AUDNOK",
+    "action": "BUY",
+    "entry_zone": [
+      6.65399,
+      6.65459
+    ],
+    "stop_loss": 6.65229,
+    "take_profit": 6.65829,
+    "risk_reward": 2,
+    "entry_method": "STOP_ENTRY",
+    "stop_loss_logic": "ATR-based: 2.0x 1H ATR below entry",
+    "invalidations": [
+      "4H structure shift to bearish",
+      "Daily close below 20 EMA"
+    ],
+    "confluence_factors": [
+      {
+        "factor": "Strong bullish structural bias",
+        "score": 75,
+        "weight": 0.35,
+        "category": "STRUCTURE"
+      },
+      {
+        "factor": "Optimal volatility environment",
+        "score": 82,
+        "weight": 0.08,
+        "category": "MARKET_CONDITIONS"
+      },
+      {
+        "factor": "LONDON session timing",
+        "score": 85,
+        "weight": 0.05,
+        "category": "TIMING"
+      }
+    ],
+    "confidence_category": "HIGH",
+    "recommendation": "Execute with standard position",
+    "position_sizing": {
+      "conservative": 0.015,
+      "moderate": 0.025,
+      "aggressive": 0.04
+    },
+    "volatility_context": {
+      "atr_1h": 0.001,
+      "atr_4h": 0.002,
+      "atr_1d": 0.004,
+      "adr": 0.096,
+      "volatility_percentile": 50,
+      "session_volatility": 1.2
+    },
+    "session_context": {
+      "session": "LONDON",
+      "activity": "HIGH"
+    },
+    "timeframe": "1H",
+    "validity_window": "6 hours",
+    "bias_explanation": "Strong bullish structure with 75% confidence. Demand zones holding, potential for continuation.",
+    "setup_quality": "A"
+  },
+  "risk_assessment": {
+    "level": "HIGH",
+    "factors": [],
+    "recommended_position_size": 0.5
+  },
+  "timestamp": "2025-08-07T10:50:02.797396",
+  "full_analysis": {
+    "symbol": "AUDNOK",
+    "timestamp": "2025-08-07T10:50:02.796660",
+    "timeframes_analyzed": [
+      "4H",
+      "1H"
+    ],
+    "structural": {
+      "symbol": "AUDNOK",
+      "timeframes_analyzed": [
+        "4H",
+        "1H"
+      ],
+      "current_price": 6.65429,
+      "zones": {
+        "supply": [
+          {
+            "price": 6.65756,
+            "zone_low": 6.543425,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Break of resistance turned supply",
+            "tested": true,
+            "retest_count": 507,
+            "volume_confirmation": false,
+            "distance_from_price": 0.049141230694793134,
+            "created_bars_ago": 543
+          },
+          {
+            "price": 6.64029,
+            "zone_low": 6.591105,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Break of resistance turned supply",
+            "tested": true,
+            "retest_count": 150,
+            "volume_confirmation": false,
+            "distance_from_price": 0.2103905901305676,
+            "created_bars_ago": 172
+          },
+          {
+            "price": 6.69125,
+            "zone_low": 6.66492,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Break of resistance turned supply",
+            "tested": true,
+            "retest_count": 141,
+            "volume_confirmation": false,
+            "distance_from_price": 0.5554311579447326,
+            "created_bars_ago": 436
+          },
+          {
+            "price": 6.693665,
+            "zone_low": 6.669745,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Break of resistance turned supply",
+            "tested": true,
+            "retest_count": 21,
+            "volume_confirmation": false,
+            "distance_from_price": 0.5917235347422581,
+            "created_bars_ago": 63
+          },
+          {
+            "price": 6.699975,
+            "zone_low": 6.662525,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Break of resistance turned supply",
+            "tested": true,
+            "retest_count": 128,
+            "volume_confirmation": false,
+            "distance_from_price": 0.6865495792939689,
+            "created_bars_ago": 391
+          },
+          {
+            "price": 6.7021,
+            "zone_low": 6.652935,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Previous resistance level",
+            "tested": true,
+            "retest_count": 241,
+            "volume_confirmation": false,
+            "distance_from_price": 0.7184838652959239,
+            "created_bars_ago": 460
+          },
+          {
+            "price": 6.71494,
+            "zone_low": 6.69176,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Break of resistance turned supply",
+            "tested": true,
+            "retest_count": 74,
+            "volume_confirmation": false,
+            "distance_from_price": 0.9114420922442629,
+            "created_bars_ago": 468
+          },
+          {
+            "price": 6.58525,
+            "zone_low": 6.57063,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Previous resistance level",
+            "tested": true,
+            "retest_count": 81,
+            "volume_confirmation": false,
+            "distance_from_price": 1.0375261673296374,
+            "created_bars_ago": 299
+          },
+          {
+            "price": 6.74297,
+            "zone_low": 6.724385,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Previous resistance level",
+            "tested": true,
+            "retest_count": 10,
+            "volume_confirmation": false,
+            "distance_from_price": 1.332674109484259,
+            "created_bars_ago": 422
+          },
+          {
+            "price": 6.75353,
+            "zone_low": 6.67048,
+            "timeframe": "4H",
+            "zone_type": "SUPPLY",
+            "strength": 60,
+            "formation_reason": "Break of resistance turned supply",
+            "tested": true,
+            "retest_count": 304,
+            "volume_confirmation": false,
+            "distance_from_price": 1.491368726039893,
+            "created_bars_ago": 525
+          }
+        ],
+        "demand": [
+          {
+            "price": 6.64885,
+            "zone_high": 6.699245,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Previous support level",
+            "tested": true,
+            "retest_count": 294,
+            "volume_confirmation": false,
+            "distance_from_price": 0.0817517721650127,
+            "created_bars_ago": 513
+          },
+          {
+            "price": 6.667265,
+            "zone_high": 6.699105,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Previous support level",
+            "tested": true,
+            "retest_count": 198,
+            "volume_confirmation": false,
+            "distance_from_price": 0.19498699335317288,
+            "created_bars_ago": 492
+          },
+          {
+            "price": 6.6716,
+            "zone_high": 6.718375,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Break of support turned demand",
+            "tested": true,
+            "retest_count": 303,
+            "volume_confirmation": false,
+            "distance_from_price": 0.26013293679716637,
+            "created_bars_ago": 660
+          },
+          {
+            "price": 6.62704,
+            "zone_high": 6.670065,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Previous support level",
+            "tested": true,
+            "retest_count": 259,
+            "volume_confirmation": false,
+            "distance_from_price": 0.4095102557898672,
+            "created_bars_ago": 464
+          },
+          {
+            "price": 6.602415,
+            "zone_high": 6.668355,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Previous support level",
+            "tested": true,
+            "retest_count": 394,
+            "volume_confirmation": false,
+            "distance_from_price": 0.779572275930263,
+            "created_bars_ago": 520
+          },
+          {
+            "price": 6.601605,
+            "zone_high": 6.618895,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Break of support turned demand",
+            "tested": true,
+            "retest_count": 160,
+            "volume_confirmation": false,
+            "distance_from_price": 0.7917448743592393,
+            "created_bars_ago": 612
+          },
+          {
+            "price": 6.594565,
+            "zone_high": 6.627685,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Break of support turned demand",
+            "tested": true,
+            "retest_count": 217,
+            "volume_confirmation": false,
+            "distance_from_price": 0.8975412853963287,
+            "created_bars_ago": 476
+          },
+          {
+            "price": 6.5396,
+            "zone_high": 6.583775,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Break of support turned demand",
+            "tested": true,
+            "retest_count": 224,
+            "volume_confirmation": false,
+            "distance_from_price": 1.7235497701482732,
+            "created_bars_ago": 570
+          },
+          {
+            "price": 6.5249,
+            "zone_high": 6.55922,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Break of support turned demand",
+            "tested": true,
+            "retest_count": 132,
+            "volume_confirmation": false,
+            "distance_from_price": 1.944459889785385,
+            "created_bars_ago": 346
+          },
+          {
+            "price": 6.80265,
+            "zone_high": 6.83499,
+            "timeframe": "4H",
+            "zone_type": "DEMAND",
+            "strength": 60,
+            "formation_reason": "Break of support turned demand",
+            "tested": true,
+            "retest_count": 8,
+            "volume_confirmation": false,
+            "distance_from_price": 2.2295391394123234,
+            "created_bars_ago": 674
+          }
+        ]
+      },
+      "bos_signals": [],
+      "trend_analysis": {
+        "overall_bias": "BULLISH",
+        "strength": 61.02672571400304,
+        "timeframe_analysis": {
+          "4H": {
+            "direction": "NEUTRAL",
+            "strength": 59.51032882947454,
+            "trend_data": {
+              "current_price": 6.654215,
+              "ema_20": 6.638429676163664,
+              "ema_50": 6.6409340192064645,
+              "ema_20_slope": 0.000015593998418061972,
+              "ema_50_slope": -0.0001474474594767905,
+              "higher_highs": 10,
+              "lower_lows": 10,
+              "price_above_ema20": true,
+              "price_above_ema50": true,
+              "ema20_above_ema50": false
+            },
+            "weight": 0.7
+          },
+          "1H": {
+            "direction": "BULLISH",
+            "strength": 62.95668538522114,
+            "trend_data": {
+              "current_price": 6.654285,
+              "ema_20": 6.636898952099691,
+              "ema_50": 6.636122832256041,
+              "ema_20_slope": 0.0020085312317789316,
+              "ema_50_slope": 0.00017884060186474927,
+              "higher_highs": 10,
+              "lower_lows": 9,
+              "price_above_ema20": true,
+              "price_above_ema50": true,
+              "ema20_above_ema50": true
+            },
+            "weight": 0.55
+          }
+        },
+        "primary_timeframe": "4H",
+        "alignment_score": 50
+      },
+      "patterns": [
+        {
+          "pattern_type": "RANGE_CONSOLIDATION",
+          "timeframe": "4H",
+          "reliability": 90,
+          "formation_bars": 20,
+          "range_top": 6.669735,
+          "range_bottom": 6.61568,
+          "range_size": 0.8137495140347512,
+          "target_projection": null,
+          "invalidation_level": null
+        },
+        {
+          "pattern_type": "RANGE_CONSOLIDATION",
+          "timeframe": "1H",
+          "reliability": 90,
+          "formation_bars": 20,
+          "range_top": 6.669735,
+          "range_bottom": 6.61568,
+          "range_size": 0.8137495140347512,
+          "target_projection": null,
+          "invalidation_level": null
+        },
+        {
+          "pattern_type": "DOUBLE_BOTTOM",
+          "timeframe": "1H",
+          "reliability": 89.99712803521331,
+          "formation_bars": 9,
+          "trough1_price": 6.61568,
+          "trough2_price": 6.61663,
+          "neckline": 6.62779,
+          "target_projection": 6.6399,
+          "invalidation_level": 6.61568
+        },
+        {
+          "pattern_type": "DOUBLE_TOP",
+          "timeframe": "4H",
+          "reliability": 89.99672539918586,
+          "formation_bars": 11,
+          "peak1_price": 6.6573,
+          "peak2_price": 6.65621,
+          "neckline": 6.639515,
+          "target_projection": 6.62173,
+          "invalidation_level": 6.6573
+        },
+        {
+          "pattern_type": "DOUBLE_BOTTOM",
+          "timeframe": "4H",
+          "reliability": 89.99340959659476,
+          "formation_bars": 24,
+          "trough1_price": 6.61568,
+          "trough2_price": 6.61786,
+          "neckline": 6.6573,
+          "target_projection": 6.69892,
+          "invalidation_level": 6.61568
+        },
+        {
+          "pattern_type": "DOUBLE_TOP",
+          "timeframe": "1H",
+          "reliability": 89.92870781222942,
+          "formation_bars": 25,
+          "peak1_price": 6.669735,
+          "peak2_price": 6.64596,
+          "neckline": 6.623675,
+          "target_projection": 6.577615000000001,
+          "invalidation_level": 6.669735
+        }
+      ],
+      "market_phase": "CONSOLIDATION",
+      "bias": "BULLISH",
+      "confluence_score": 60,
+      "analysis_timestamp": "2025-08-07T11:50:02.794996"
+    },
+    "indicators": {
+      "symbol": "AUDNOK",
+      "timeframes": {
+        "4H": {
+          "timeframe": "4H",
+          "bias": "BULLISH",
+          "indicator_strength": 23.75505597810367,
+          "signals": [
+            {
+              "indicator": "rsi",
+              "timeframe": "4H",
+              "signal": "NEUTRAL",
+              "strength": 50,
+              "value": 60.75595727198005,
+              "threshold_upper": 70,
+              "threshold_lower": 30,
+              "divergence": false,
+              "divergence_type": null
+            },
+            {
+              "indicator": "macd",
+              "timeframe": "4H",
+              "signal": "BUY",
+              "strength": 14.019539570479887,
+              "value": -0.00034523563801514,
+              "threshold_upper": null,
+              "threshold_lower": null,
+              "divergence": false,
+              "divergence_type": null
+            },
+            {
+              "indicator": "adx",
+              "timeframe": "4H",
+              "signal": "NEUTRAL",
+              "strength": 30,
+              "value": 24.06143185856043,
+              "threshold_upper": null,
+              "threshold_lower": 25,
+              "divergence": false,
+              "divergence_type": null
+            },
+            {
+              "indicator": "bollinger_bands",
+              "timeframe": "4H",
+              "signal": "NEUTRAL",
+              "strength": 20,
+              "value": 0,
+              "threshold_upper": 0.95,
+              "threshold_lower": 0.05,
+              "divergence": false,
+              "divergence_type": null
+            },
+            {
+              "indicator": "ema_trend",
+              "timeframe": "4H",
+              "signal": "BUY",
+              "strength": 4.7557403200384565,
+              "value": 0,
+              "threshold_upper": null,
+              "threshold_lower": null,
+              "divergence": false,
+              "divergence_type": null
+            }
+          ],
+          "indicators": {
+            "rsi": {
+              "value": 60.75595727198005,
+              "signal": "NEUTRAL",
+              "strength": 50,
+              "threshold_upper": 70,
+              "threshold_lower": 30,
+              "divergence": false,
+              "divergence_type": null
+            },
+            "macd": {
+              "value": -0.00034523563801514,
+              "signal_line": -0.0017471895950631287,
+              "histogram": 0.0014019539570479887,
+              "signal": "BUY",
+              "strength": 14.019539570479887,
+              "threshold_upper": null,
+              "threshold_lower": null,
+              "divergence": false,
+              "divergence_type": null
+            },
+            "adx": {
+              "value": 24.06143185856043,
+              "di_plus": 31.542731705257506,
+              "di_minus": 16.733858201236657,
+              "signal": "NEUTRAL",
+              "strength": 30,
+              "threshold_upper": null,
+              "threshold_lower": 25,
+              "divergence": false,
+              "divergence_type": null
+            },
+            "bollinger_bands": {
+              "upper": 6.658905990175702,
+              "middle": 6.638751999999999,
+              "lower": 6.6185980098242965,
+              "position": 0.8836213043966414,
+              "signal": "NEUTRAL",
+              "strength": 20,
+              "threshold_upper": 0.95,
+              "threshold_lower": 0.05,
+              "divergence": false,
+              "divergence_type": null
+            },
+            "ema_trend": {
+              "ema_20": 6.638429676163664,
+              "ema_50": 6.6409340192064645,
+              "trend": "WEAK_UPTREND",
+              "signal": "BUY",
+              "strength": 4.7557403200384565,
+              "threshold_upper": null,
+              "threshold_lower": null,
+              "divergence": false,
+              "divergence_type": null
+            }
+          },
+          "dominant_indicator": "RSI",
+          "signal_count": 5,
+          "bullish_signals": 2,
+          "bearish_signals": 0,
+          "neutral_signals": 3,
+          "timeframe_weight": 0.37340425531914895,
+          "volatility_context": {
+            "atr": 0.016920357142857143,
+            "atr_normalized": 0.2542802891529225,
+            "volatility_percentile": 0,
+            "price_range_compression": 0.9123206751054774,
+            "is_high_volatility": false,
+            "is_low_volatility": true
+          },
+          "enhanced": true
+        },
+        "1H": {
+          "timeframe": "1H",
+          "bias": "BULLISH",
+          "indicator_strength": 21.60501649691634,
+          "signals": [
+            {
+              "indicator": "rsi",
+              "timeframe": "1H",
+              "signal": "SELL",
+              "strength": 1.7445729413407427,
+              "value": 70.5238957781804,
+              "threshold_upper": 70,
+              "threshold_lower": 30,
+              "divergence": false,
+              "divergence_type": null
+            },
+            {
+              "indicator": "macd",
+              "timeframe": "1H",
+              "signal": "BUY",
+              "strength": 47.28984641347614,
+              "value": 0.004571552574760496,
+              "threshold_upper": null,
+              "threshold_lower": null,
+              "divergence": false,
+              "divergence_type": null
+            },
+            {
+              "indicator": "adx",
+              "timeframe": "1H",
+              "signal": "BUY",
+              "strength": 36.25379881862245,
+              "value": 36.25379881862245,
+              "threshold_upper": null,
+              "threshold_lower": 25,
+              "divergence": false,
+              "divergence_type": null
+            },
+            {
+              "indicator": "bollinger_bands",
+              "timeframe": "1H",
+              "signal": "NEUTRAL",
+              "strength": 20,
+              "value": 0,
+              "threshold_upper": 0.95,
+              "threshold_lower": 0.05,
+              "divergence": false,
+              "divergence_type": null
+            },
+            {
+              "indicator": "ema_trend",
+              "timeframe": "1H",
+              "signal": "BUY",
+              "strength": 2.736864311142359,
+              "value": 0,
+              "threshold_upper": null,
+              "threshold_lower": null,
+              "divergence": false,
+              "divergence_type": null
+            }
+          ],
+          "indicators": {
+            "rsi": {
+              "value": 70.5238957781804,
+              "signal": "SELL",
+              "strength": 1.7445729413407427,
+              "threshold_upper": 70,
+              "threshold_lower": 30,
+              "divergence": false,
+              "divergence_type": null
+            },
+            "macd": {
+              "value": 0.004571552574760496,
+              "signal_line": -0.00015743206658711873,
+              "histogram": 0.004728984641347614,
+              "signal": "BUY",
+              "strength": 47.28984641347614,
+              "threshold_upper": null,
+              "threshold_lower": null,
+              "divergence": false,
+              "divergence_type": null
+            },
+            "adx": {
+              "value": 36.25379881862245,
+              "di_plus": 36.316152199934514,
+              "di_minus": 10.816496789872884,
+              "signal": "BUY",
+              "strength": 36.25379881862245,
+              "threshold_upper": null,
+              "threshold_lower": 25,
+              "divergence": false,
+              "divergence_type": null
+            },
+            "bollinger_bands": {
+              "upper": 6.659080865387488,
+              "middle": 6.63095125,
+              "lower": 6.6028216346125115,
+              "position": 0.9147541599587321,
+              "signal": "NEUTRAL",
+              "strength": 20,
+              "threshold_upper": 0.95,
+              "threshold_lower": 0.05,
+              "divergence": false,
+              "divergence_type": null
+            },
+            "ema_trend": {
+              "ema_20": 6.636898952099691,
+              "ema_50": 6.636122832256041,
+              "trend": "STRONG_UPTREND",
+              "signal": "BUY",
+              "strength": 2.736864311142359,
+              "threshold_upper": null,
+              "threshold_lower": null,
+              "divergence": false,
+              "divergence_type": null
+            }
+          },
+          "dominant_indicator": "MACD",
+          "signal_count": 5,
+          "bullish_signals": 3,
+          "bearish_signals": 1,
+          "neutral_signals": 1,
+          "timeframe_weight": 0.19148936170212766,
+          "volatility_context": {
+            "atr": 0.009846071428571523,
+            "atr_normalized": 0.14796588106117373,
+            "volatility_percentile": 30,
+            "price_range_compression": 1,
+            "is_high_volatility": false,
+            "is_low_volatility": false
+          },
+          "enhanced": true
+        }
+      },
+      "divergences": [],
+      "confluence_matrix": {
+        "bullish_confluence": 100,
+        "bearish_confluence": 0,
+        "neutral_confluence": 0,
+        "timeframe_agreement": 100,
+        "strongest_timeframe": "4H",
+        "weakest_timeframe": "1H",
+        "timeframe_weights": {
+          "1W": 0.4351063829787234,
+          "1D": 0.4351063829787234,
+          "4H": 0.37340425531914895,
+          "1H": 0.19148936170212766,
+          "30M": 0.1,
+          "15M": 0.05
+        },
+        "enhanced": true
+      },
+      "dominant_signals": {
+        "rsi": {
+          "dominant_signal": "NEUTRAL",
+          "strength": 33.05084745762712,
+          "buy_weight": 0,
+          "sell_weight": 0.3340671589801422,
+          "neutral_weight": 18.670212765957448,
+          "timeframe_count": 2
+        },
+        "macd": {
+          "dominant_signal": "BUY",
+          "strength": 25.2976096867498,
+          "buy_weight": 14.29045823794058,
+          "sell_weight": 0,
+          "neutral_weight": 0,
+          "timeframe_count": 2
+        },
+        "adx": {
+          "dominant_signal": "NEUTRAL",
+          "strength": 19.830508474576273,
+          "buy_weight": 6.942216795055363,
+          "sell_weight": 0,
+          "neutral_weight": 11.202127659574469,
+          "timeframe_count": 2
+        },
+        "bollinger_bands": {
+          "dominant_signal": "NEUTRAL",
+          "strength": 20,
+          "buy_weight": 0,
+          "sell_weight": 0,
+          "neutral_weight": 11.297872340425531,
+          "timeframe_count": 2
+        },
+        "ema_trend": {
+          "dominant_signal": "BUY",
+          "strength": 4.071375571260118,
+          "buy_weight": 2.2998940727011945,
+          "sell_weight": 0,
+          "neutral_weight": 0,
+          "timeframe_count": 2
+        }
+      },
+      "overall_bias": {
+        "overall_bias": "BULLISH",
+        "bias_strength": 14.68449262900496,
+        "bias_distribution": {
+          "BULLISH": 2,
+          "BEARISH": 0,
+          "NEUTRAL": 3
+        },
+        "timeframe_count": 5,
+        "volatility_adjusted": true,
+        "average_volatility": 15,
+        "volatility_regime": "LOW"
+      },
+      "volume_analysis": {
+        "trend": "STABLE",
+        "score": 50,
+        "notable_levels": [],
+        "volume_spike_detected": false
+      },
+      "timeframe_weights": {
+        "1W": 0.4351063829787234,
+        "1D": 0.4351063829787234,
+        "4H": 0.37340425531914895,
+        "1H": 0.19148936170212766,
+        "30M": 0.1,
+        "15M": 0.05
+      },
+      "volatility_context": {
+        "4H": {
+          "atr": 0.016920357142857143,
+          "atr_normalized": 0.2542802891529225,
+          "volatility_percentile": 0,
+          "price_range_compression": 0.9123206751054774,
+          "is_high_volatility": false,
+          "is_low_volatility": true
+        },
+        "1H": {
+          "atr": 0.009846071428571523,
+          "atr_normalized": 0.14796588106117373,
+          "volatility_percentile": 30,
+          "price_range_compression": 1,
+          "is_high_volatility": false,
+          "is_low_volatility": false
+        }
+      },
+      "trend_strength_analysis": {
+        "timeframe_trends": {
+          "4H": {
+            "direction": "BULLISH",
+            "strength": 23.75505597810367,
+            "weight": 0.37340425531914895,
+            "weighted_strength": 8.870238987568499
+          },
+          "1H": {
+            "direction": "BULLISH",
+            "strength": 21.60501649691634,
+            "weight": 0.19148936170212766,
+            "weighted_strength": 4.137130818558448
+          }
+        },
+        "overall_trend": "BULLISH",
+        "trend_consistency": 1
+      },
+      "market_regime": "LOW_VOLATILITY_TRENDING",
+      "signal_reliability": {
+        "reliability_score": 100,
+        "weight_factor": 1.6666666666666667,
+        "volatility_factor": 1,
+        "rating": "HIGH"
+      },
+      "analysis_timestamp": "2025-08-07T10:49:57.011525"
+    },
+    "sentiment": {
+      "symbol": "AUDNOK",
+      "bias": "NEUTRAL",
+      "score": 50,
+      "confidence": 0,
+      "news_sentiment": {
+        "overall_sentiment": "NEUTRAL",
+        "score": 50,
+        "confidence": 0,
+        "news_items": [],
+        "enhanced": true,
+        "correlation_weighted": true
+      },
+      "economic_sentiment": {
+        "events": [],
+        "overall_impact": "LOW",
+        "score": 50,
+        "enhanced": true
+      },
+      "cot_sentiment": {
+        "overall_bias": "NEUTRAL",
+        "score": 50,
+        "confidence": 0
+      },
+      "positioning_sentiment": {
+        "overall_bias": "NEUTRAL",
+        "score": 50,
+        "confidence": 30
+      },
+      "overall_sentiment": {
+        "overall_score": 50,
+        "correlation_enhanced": true,
+        "correlation_strength": 0.5
+      },
+      "event_correlations": {
+        "correlations": [],
+        "overall_strength": 0.5,
+        "event_count": 0,
+        "optimal_timeframe": "1H"
+      },
+      "correlation_strength": 0.5,
+      "event_risk": "LOW",
+      "optimal_trading_timeframe": "1H",
+      "base_currency_sentiment": {},
+      "quote_currency_sentiment": {},
+      "analysis_timestamp": "2025-08-07T11:49:47.995907"
+    },
+    "market_conditions": {
+      "symbol": "AUDNOK",
+      "session": "LONDON",
+      "session_info": {
+        "current_session": "LONDON",
+        "active_sessions": [
+          "LONDON"
+        ],
+        "session_overlaps": [],
+        "liquidity_level": "HIGH",
+        "next_session": {
+          "session": "NEW_YORK",
+          "open_time": "2025-08-07 13:00 UTC",
+          "hours_until": 2.2
+        },
+        "is_weekend": false,
+        "market_open": true
+      },
+      "volatility": "MODERATE",
+      "volatility_analysis": {
+        "current_level": "MODERATE",
+        "daily_range_pct": 0.81,
+        "atr_current": 98.5,
+        "atr_percentile": 60.4,
+        "volatility_trend": "STABLE",
+        "spike_detected": true,
+        "risk_level": "EXTREME",
+        "thresholds": {
+          "EXTREME": 2,
+          "HIGH": 1.2,
+          "MODERATE": 0.6,
+          "LOW": 0.6
+        }
+      },
+      "liquidity": "HIGH",
+      "liquidity_analysis": {
+        "level": "HIGH",
+        "depth_score": 80,
+        "spread_analysis": {
+          "current_spread": 3,
+          "average_spread": 3,
+          "spread_ratio": 1,
+          "spread_warning": false
+        },
+        "session_impact": "LONDON",
+        "warning_flags": [],
+        "pair_characteristics": {
+          "avg_spread": 3,
+          "volatility": "MEDIUM",
+          "liquidity": "MEDIUM"
+        }
+      },
+      "market_health": {
+        "health_level": "GOOD",
+        "health_score": 70,
+        "indicators": {
+          "vix_level": "NORMAL",
+          "risk_sentiment": "NEUTRAL",
+          "correlation_breakdown": false,
+          "central_bank_action": "NONE",
+          "geopolitical_risk": "LOW",
+          "economic_uncertainty": "MODERATE"
+        },
+        "recommendations": []
+      },
+      "risk_assessment": {
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "risk_factors": [
+          "Volatility spike in progress"
+        ],
+        "trading_recommendation": "Good trading conditions - slight caution on position sizing"
+      },
+      "timing_analysis": {
+        "timing_score": 75,
+        "timing_recommendation": "GOOD",
+        "timing_factors": [
+          "Major session active",
+          "Optimal volatility for trading"
+        ],
+        "next_optimal_window": {
+          "session": "New York Open",
+          "time": "2025-08-07 13:00 UTC",
+          "hours_until": 2.2,
+          "description": "Major USD session beginning"
+        },
+        "current_session_remaining": {
+          "hours_remaining": 4.5,
+          "description": "Approximately 4.5 hours remaining in LONDON session"
+        }
+      },
+      "trend_strength": "MODERATE",
+      "overall_score": 80,
+      "analysis_timestamp": "2025-08-07T11:49:50.035212"
+    },
+    "confluence_signal": {
+      "action": "HOLD",
+      "bias": "NEUTRAL",
+      "score": 44.6,
+      "confidence_level": "INSUFFICIENT",
+      "signal_type": "CONTINUATION_BOS",
+      "component_scores": {
+        "structural_analysis": {
+          "score": 60,
+          "details": "BULLISH"
+        },
+        "technical_indicators": {
+          "score": 13.2,
+          "details": {
+            "overall_bias": "BULLISH",
+            "bias_strength": 14.68449262900496,
+            "bias_distribution": {
+              "BULLISH": 2,
+              "BEARISH": 0,
+              "NEUTRAL": 3
+            },
+            "timeframe_count": 5,
+            "volatility_adjusted": true,
+            "average_volatility": 15,
+            "volatility_regime": "LOW"
+          }
+        },
+        "news_sentiment": {
+          "score": 50,
+          "details": "NEUTRAL"
+        }
+      },
+      "scoring_breakdown": {
+        "structural_points": 33,
+        "technical_points": 4.6,
+        "news_points": 5,
+        "sa_weighted": 33,
+        "ti_weighted": 4.6,
+        "ns_weighted": 5,
+        "raw_total": 42.6,
+        "disagreement_penalty": 0,
+        "risk_adjustment": 2,
+        "final_confidence": 44.6
+      },
+      "bias_breakdown": {
+        "structural": "BULLISH",
+        "indicators": {
+          "overall_bias": "BULLISH",
+          "bias_strength": 14.68449262900496,
+          "bias_distribution": {
+            "BULLISH": 2,
+            "BEARISH": 0,
+            "NEUTRAL": 3
+          },
+          "timeframe_count": 5,
+          "volatility_adjusted": true,
+          "average_volatility": 15,
+          "volatility_regime": "LOW"
+        },
+        "sentiment": "NEUTRAL"
+      },
+      "confluence_factors": [
+        "Technical analysis completed",
+        "Multi-component evaluation performed",
+        "Risk assessment included"
+      ]
+    },
+    "execution_plan": {
+      "symbol": "AUDNOK",
+      "action": "BUY",
+      "entry_zone": [
+        6.65399,
+        6.65459
+      ],
+      "stop_loss": 6.65229,
+      "take_profit": 6.65829,
+      "risk_reward": 2,
+      "entry_method": "STOP_ENTRY",
+      "stop_loss_logic": "ATR-based: 2.0x 1H ATR below entry",
+      "invalidations": [
+        "4H structure shift to bearish",
+        "Daily close below 20 EMA"
+      ],
+      "confluence_factors": [
+        {
+          "factor": "Strong bullish structural bias",
+          "score": 75,
+          "weight": 0.35,
+          "category": "STRUCTURE"
+        },
+        {
+          "factor": "Optimal volatility environment",
+          "score": 82,
+          "weight": 0.08,
+          "category": "MARKET_CONDITIONS"
+        },
+        {
+          "factor": "LONDON session timing",
+          "score": 85,
+          "weight": 0.05,
+          "category": "TIMING"
+        }
+      ],
+      "confidence_category": "HIGH",
+      "recommendation": "Execute with standard position",
+      "position_sizing": {
+        "conservative": 0.015,
+        "moderate": 0.025,
+        "aggressive": 0.04
+      },
+      "volatility_context": {
+        "atr_1h": 0.001,
+        "atr_4h": 0.002,
+        "atr_1d": 0.004,
+        "adr": 0.096,
+        "volatility_percentile": 50,
+        "session_volatility": 1.2
+      },
+      "session_context": {
+        "session": "LONDON",
+        "activity": "HIGH"
+      },
+      "timeframe": "1H",
+      "validity_window": "6 hours",
+      "bias_explanation": "Strong bullish structure with 75% confidence. Demand zones holding, potential for continuation.",
+      "setup_quality": "A"
+    },
+    "analysis_duration_ms": 0,
+    "confidence_level": "VERY_LOW",
+    "risk_assessment": {
+      "level": "HIGH",
+      "factors": [],
+      "recommended_position_size": 0.5
+    }
+  },
+  "confluence_signal": {
+    "action": "HOLD",
+    "bias": "NEUTRAL",
+    "score": 44.6,
+    "confidence_level": "INSUFFICIENT",
+    "signal_type": "CONTINUATION_BOS",
+    "component_scores": {
+      "structural_analysis": {
+        "score": 60,
+        "details": "BULLISH"
+      },
+      "technical_indicators": {
+        "score": 13.2,
+        "details": {
+          "overall_bias": "BULLISH",
+          "bias_strength": 14.68449262900496,
+          "bias_distribution": {
+            "BULLISH": 2,
+            "BEARISH": 0,
+            "NEUTRAL": 3
+          },
+          "timeframe_count": 5,
+          "volatility_adjusted": true,
+          "average_volatility": 15,
+          "volatility_regime": "LOW"
+        }
+      },
+      "news_sentiment": {
+        "score": 50,
+        "details": "NEUTRAL"
+      }
+    },
+    "scoring_breakdown": {
+      "structural_points": 33,
+      "technical_points": 4.6,
+      "news_points": 5,
+      "sa_weighted": 33,
+      "ti_weighted": 4.6,
+      "ns_weighted": 5,
+      "raw_total": 42.6,
+      "disagreement_penalty": 0,
+      "risk_adjustment": 2,
+      "final_confidence": 44.6
+    },
+    "bias_breakdown": {
+      "structural": "BULLISH",
+      "indicators": {
+        "overall_bias": "BULLISH",
+        "bias_strength": 14.68449262900496,
+        "bias_distribution": {
+          "BULLISH": 2,
+          "BEARISH": 0,
+          "NEUTRAL": 3
+        },
+        "timeframe_count": 5,
+        "volatility_adjusted": true,
+        "average_volatility": 15,
+        "volatility_regime": "LOW"
+      },
+      "sentiment": "NEUTRAL"
+    },
+    "confluence_factors": [
+      "Technical analysis completed",
+      "Multi-component evaluation performed",
+      "Risk assessment included"
+    ]
+  },
+  "structural": {
+    "symbol": "AUDNOK",
+    "timeframes_analyzed": [
+      "4H",
+      "1H"
+    ],
+    "current_price": 6.65429,
+    "zones": {
+      "supply": [
+        {
+          "price": 6.65756,
+          "zone_low": 6.543425,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Break of resistance turned supply",
+          "tested": true,
+          "retest_count": 507,
+          "volume_confirmation": false,
+          "distance_from_price": 0.049141230694793134,
+          "created_bars_ago": 543
+        },
+        {
+          "price": 6.64029,
+          "zone_low": 6.591105,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Break of resistance turned supply",
+          "tested": true,
+          "retest_count": 150,
+          "volume_confirmation": false,
+          "distance_from_price": 0.2103905901305676,
+          "created_bars_ago": 172
+        },
+        {
+          "price": 6.69125,
+          "zone_low": 6.66492,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Break of resistance turned supply",
+          "tested": true,
+          "retest_count": 141,
+          "volume_confirmation": false,
+          "distance_from_price": 0.5554311579447326,
+          "created_bars_ago": 436
+        },
+        {
+          "price": 6.693665,
+          "zone_low": 6.669745,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Break of resistance turned supply",
+          "tested": true,
+          "retest_count": 21,
+          "volume_confirmation": false,
+          "distance_from_price": 0.5917235347422581,
+          "created_bars_ago": 63
+        },
+        {
+          "price": 6.699975,
+          "zone_low": 6.662525,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Break of resistance turned supply",
+          "tested": true,
+          "retest_count": 128,
+          "volume_confirmation": false,
+          "distance_from_price": 0.6865495792939689,
+          "created_bars_ago": 391
+        },
+        {
+          "price": 6.7021,
+          "zone_low": 6.652935,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Previous resistance level",
+          "tested": true,
+          "retest_count": 241,
+          "volume_confirmation": false,
+          "distance_from_price": 0.7184838652959239,
+          "created_bars_ago": 460
+        },
+        {
+          "price": 6.71494,
+          "zone_low": 6.69176,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Break of resistance turned supply",
+          "tested": true,
+          "retest_count": 74,
+          "volume_confirmation": false,
+          "distance_from_price": 0.9114420922442629,
+          "created_bars_ago": 468
+        },
+        {
+          "price": 6.58525,
+          "zone_low": 6.57063,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Previous resistance level",
+          "tested": true,
+          "retest_count": 81,
+          "volume_confirmation": false,
+          "distance_from_price": 1.0375261673296374,
+          "created_bars_ago": 299
+        },
+        {
+          "price": 6.74297,
+          "zone_low": 6.724385,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Previous resistance level",
+          "tested": true,
+          "retest_count": 10,
+          "volume_confirmation": false,
+          "distance_from_price": 1.332674109484259,
+          "created_bars_ago": 422
+        },
+        {
+          "price": 6.75353,
+          "zone_low": 6.67048,
+          "timeframe": "4H",
+          "zone_type": "SUPPLY",
+          "strength": 60,
+          "formation_reason": "Break of resistance turned supply",
+          "tested": true,
+          "retest_count": 304,
+          "volume_confirmation": false,
+          "distance_from_price": 1.491368726039893,
+          "created_bars_ago": 525
+        }
+      ],
+      "demand": [
+        {
+          "price": 6.64885,
+          "zone_high": 6.699245,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Previous support level",
+          "tested": true,
+          "retest_count": 294,
+          "volume_confirmation": false,
+          "distance_from_price": 0.0817517721650127,
+          "created_bars_ago": 513
+        },
+        {
+          "price": 6.667265,
+          "zone_high": 6.699105,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Previous support level",
+          "tested": true,
+          "retest_count": 198,
+          "volume_confirmation": false,
+          "distance_from_price": 0.19498699335317288,
+          "created_bars_ago": 492
+        },
+        {
+          "price": 6.6716,
+          "zone_high": 6.718375,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Break of support turned demand",
+          "tested": true,
+          "retest_count": 303,
+          "volume_confirmation": false,
+          "distance_from_price": 0.26013293679716637,
+          "created_bars_ago": 660
+        },
+        {
+          "price": 6.62704,
+          "zone_high": 6.670065,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Previous support level",
+          "tested": true,
+          "retest_count": 259,
+          "volume_confirmation": false,
+          "distance_from_price": 0.4095102557898672,
+          "created_bars_ago": 464
+        },
+        {
+          "price": 6.602415,
+          "zone_high": 6.668355,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Previous support level",
+          "tested": true,
+          "retest_count": 394,
+          "volume_confirmation": false,
+          "distance_from_price": 0.779572275930263,
+          "created_bars_ago": 520
+        },
+        {
+          "price": 6.601605,
+          "zone_high": 6.618895,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Break of support turned demand",
+          "tested": true,
+          "retest_count": 160,
+          "volume_confirmation": false,
+          "distance_from_price": 0.7917448743592393,
+          "created_bars_ago": 612
+        },
+        {
+          "price": 6.594565,
+          "zone_high": 6.627685,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Break of support turned demand",
+          "tested": true,
+          "retest_count": 217,
+          "volume_confirmation": false,
+          "distance_from_price": 0.8975412853963287,
+          "created_bars_ago": 476
+        },
+        {
+          "price": 6.5396,
+          "zone_high": 6.583775,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Break of support turned demand",
+          "tested": true,
+          "retest_count": 224,
+          "volume_confirmation": false,
+          "distance_from_price": 1.7235497701482732,
+          "created_bars_ago": 570
+        },
+        {
+          "price": 6.5249,
+          "zone_high": 6.55922,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Break of support turned demand",
+          "tested": true,
+          "retest_count": 132,
+          "volume_confirmation": false,
+          "distance_from_price": 1.944459889785385,
+          "created_bars_ago": 346
+        },
+        {
+          "price": 6.80265,
+          "zone_high": 6.83499,
+          "timeframe": "4H",
+          "zone_type": "DEMAND",
+          "strength": 60,
+          "formation_reason": "Break of support turned demand",
+          "tested": true,
+          "retest_count": 8,
+          "volume_confirmation": false,
+          "distance_from_price": 2.2295391394123234,
+          "created_bars_ago": 674
+        }
+      ]
+    },
+    "bos_signals": [],
+    "trend_analysis": {
+      "overall_bias": "BULLISH",
+      "strength": 61.02672571400304,
+      "timeframe_analysis": {
+        "4H": {
+          "direction": "NEUTRAL",
+          "strength": 59.51032882947454,
+          "trend_data": {
+            "current_price": 6.654215,
+            "ema_20": 6.638429676163664,
+            "ema_50": 6.6409340192064645,
+            "ema_20_slope": 0.000015593998418061972,
+            "ema_50_slope": -0.0001474474594767905,
+            "higher_highs": 10,
+            "lower_lows": 10,
+            "price_above_ema20": true,
+            "price_above_ema50": true,
+            "ema20_above_ema50": false
+          },
+          "weight": 0.7
+        },
+        "1H": {
+          "direction": "BULLISH",
+          "strength": 62.95668538522114,
+          "trend_data": {
+            "current_price": 6.654285,
+            "ema_20": 6.636898952099691,
+            "ema_50": 6.636122832256041,
+            "ema_20_slope": 0.0020085312317789316,
+            "ema_50_slope": 0.00017884060186474927,
+            "higher_highs": 10,
+            "lower_lows": 9,
+            "price_above_ema20": true,
+            "price_above_ema50": true,
+            "ema20_above_ema50": true
+          },
+          "weight": 0.55
+        }
+      },
+      "primary_timeframe": "4H",
+      "alignment_score": 50
+    },
+    "patterns": [
+      {
+        "pattern_type": "RANGE_CONSOLIDATION",
+        "timeframe": "4H",
+        "reliability": 90,
+        "formation_bars": 20,
+        "range_top": 6.669735,
+        "range_bottom": 6.61568,
+        "range_size": 0.8137495140347512,
+        "target_projection": null,
+        "invalidation_level": null
+      },
+      {
+        "pattern_type": "RANGE_CONSOLIDATION",
+        "timeframe": "1H",
+        "reliability": 90,
+        "formation_bars": 20,
+        "range_top": 6.669735,
+        "range_bottom": 6.61568,
+        "range_size": 0.8137495140347512,
+        "target_projection": null,
+        "invalidation_level": null
+      },
+      {
+        "pattern_type": "DOUBLE_BOTTOM",
+        "timeframe": "1H",
+        "reliability": 89.99712803521331,
+        "formation_bars": 9,
+        "trough1_price": 6.61568,
+        "trough2_price": 6.61663,
+        "neckline": 6.62779,
+        "target_projection": 6.6399,
+        "invalidation_level": 6.61568
+      },
+      {
+        "pattern_type": "DOUBLE_TOP",
+        "timeframe": "4H",
+        "reliability": 89.99672539918586,
+        "formation_bars": 11,
+        "peak1_price": 6.6573,
+        "peak2_price": 6.65621,
+        "neckline": 6.639515,
+        "target_projection": 6.62173,
+        "invalidation_level": 6.6573
+      },
+      {
+        "pattern_type": "DOUBLE_BOTTOM",
+        "timeframe": "4H",
+        "reliability": 89.99340959659476,
+        "formation_bars": 24,
+        "trough1_price": 6.61568,
+        "trough2_price": 6.61786,
+        "neckline": 6.6573,
+        "target_projection": 6.69892,
+        "invalidation_level": 6.61568
+      },
+      {
+        "pattern_type": "DOUBLE_TOP",
+        "timeframe": "1H",
+        "reliability": 89.92870781222942,
+        "formation_bars": 25,
+        "peak1_price": 6.669735,
+        "peak2_price": 6.64596,
+        "neckline": 6.623675,
+        "target_projection": 6.577615000000001,
+        "invalidation_level": 6.669735
+      }
+    ],
+    "market_phase": "CONSOLIDATION",
+    "bias": "BULLISH",
+    "confluence_score": 60,
+    "analysis_timestamp": "2025-08-07T11:50:02.794996"
+  },
+  "indicators": {
+    "symbol": "AUDNOK",
+    "timeframes": {
+      "4H": {
+        "timeframe": "4H",
+        "bias": "BULLISH",
+        "indicator_strength": 23.75505597810367,
+        "signals": [
+          {
+            "indicator": "rsi",
+            "timeframe": "4H",
+            "signal": "NEUTRAL",
+            "strength": 50,
+            "value": 60.75595727198005,
+            "threshold_upper": 70,
+            "threshold_lower": 30,
+            "divergence": false,
+            "divergence_type": null
+          },
+          {
+            "indicator": "macd",
+            "timeframe": "4H",
+            "signal": "BUY",
+            "strength": 14.019539570479887,
+            "value": -0.00034523563801514,
+            "threshold_upper": null,
+            "threshold_lower": null,
+            "divergence": false,
+            "divergence_type": null
+          },
+          {
+            "indicator": "adx",
+            "timeframe": "4H",
+            "signal": "NEUTRAL",
+            "strength": 30,
+            "value": 24.06143185856043,
+            "threshold_upper": null,
+            "threshold_lower": 25,
+            "divergence": false,
+            "divergence_type": null
+          },
+          {
+            "indicator": "bollinger_bands",
+            "timeframe": "4H",
+            "signal": "NEUTRAL",
+            "strength": 20,
+            "value": 0,
+            "threshold_upper": 0.95,
+            "threshold_lower": 0.05,
+            "divergence": false,
+            "divergence_type": null
+          },
+          {
+            "indicator": "ema_trend",
+            "timeframe": "4H",
+            "signal": "BUY",
+            "strength": 4.7557403200384565,
+            "value": 0,
+            "threshold_upper": null,
+            "threshold_lower": null,
+            "divergence": false,
+            "divergence_type": null
+          }
+        ],
+        "indicators": {
+          "rsi": {
+            "value": 60.75595727198005,
+            "signal": "NEUTRAL",
+            "strength": 50,
+            "threshold_upper": 70,
+            "threshold_lower": 30,
+            "divergence": false,
+            "divergence_type": null
+          },
+          "macd": {
+            "value": -0.00034523563801514,
+            "signal_line": -0.0017471895950631287,
+            "histogram": 0.0014019539570479887,
+            "signal": "BUY",
+            "strength": 14.019539570479887,
+            "threshold_upper": null,
+            "threshold_lower": null,
+            "divergence": false,
+            "divergence_type": null
+          },
+          "adx": {
+            "value": 24.06143185856043,
+            "di_plus": 31.542731705257506,
+            "di_minus": 16.733858201236657,
+            "signal": "NEUTRAL",
+            "strength": 30,
+            "threshold_upper": null,
+            "threshold_lower": 25,
+            "divergence": false,
+            "divergence_type": null
+          },
+          "bollinger_bands": {
+            "upper": 6.658905990175702,
+            "middle": 6.638751999999999,
+            "lower": 6.6185980098242965,
+            "position": 0.8836213043966414,
+            "signal": "NEUTRAL",
+            "strength": 20,
+            "threshold_upper": 0.95,
+            "threshold_lower": 0.05,
+            "divergence": false,
+            "divergence_type": null
+          },
+          "ema_trend": {
+            "ema_20": 6.638429676163664,
+            "ema_50": 6.6409340192064645,
+            "trend": "WEAK_UPTREND",
+            "signal": "BUY",
+            "strength": 4.7557403200384565,
+            "threshold_upper": null,
+            "threshold_lower": null,
+            "divergence": false,
+            "divergence_type": null
+          }
+        },
+        "dominant_indicator": "RSI",
+        "signal_count": 5,
+        "bullish_signals": 2,
+        "bearish_signals": 0,
+        "neutral_signals": 3,
+        "timeframe_weight": 0.37340425531914895,
+        "volatility_context": {
+          "atr": 0.016920357142857143,
+          "atr_normalized": 0.2542802891529225,
+          "volatility_percentile": 0,
+          "price_range_compression": 0.9123206751054774,
+          "is_high_volatility": false,
+          "is_low_volatility": true
+        },
+        "enhanced": true
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bias": "BULLISH",
+        "indicator_strength": 21.60501649691634,
+        "signals": [
+          {
+            "indicator": "rsi",
+            "timeframe": "1H",
+            "signal": "SELL",
+            "strength": 1.7445729413407427,
+            "value": 70.5238957781804,
+            "threshold_upper": 70,
+            "threshold_lower": 30,
+            "divergence": false,
+            "divergence_type": null
+          },
+          {
+            "indicator": "macd",
+            "timeframe": "1H",
+            "signal": "BUY",
+            "strength": 47.28984641347614,
+            "value": 0.004571552574760496,
+            "threshold_upper": null,
+            "threshold_lower": null,
+            "divergence": false,
+            "divergence_type": null
+          },
+          {
+            "indicator": "adx",
+            "timeframe": "1H",
+            "signal": "BUY",
+            "strength": 36.25379881862245,
+            "value": 36.25379881862245,
+            "threshold_upper": null,
+            "threshold_lower": 25,
+            "divergence": false,
+            "divergence_type": null
+          },
+          {
+            "indicator": "bollinger_bands",
+            "timeframe": "1H",
+            "signal": "NEUTRAL",
+            "strength": 20,
+            "value": 0,
+            "threshold_upper": 0.95,
+            "threshold_lower": 0.05,
+            "divergence": false,
+            "divergence_type": null
+          },
+          {
+            "indicator": "ema_trend",
+            "timeframe": "1H",
+            "signal": "BUY",
+            "strength": 2.736864311142359,
+            "value": 0,
+            "threshold_upper": null,
+            "threshold_lower": null,
+            "divergence": false,
+            "divergence_type": null
+          }
+        ],
+        "indicators": {
+          "rsi": {
+            "value": 70.5238957781804,
+            "signal": "SELL",
+            "strength": 1.7445729413407427,
+            "threshold_upper": 70,
+            "threshold_lower": 30,
+            "divergence": false,
+            "divergence_type": null
+          },
+          "macd": {
+            "value": 0.004571552574760496,
+            "signal_line": -0.00015743206658711873,
+            "histogram": 0.004728984641347614,
+            "signal": "BUY",
+            "strength": 47.28984641347614,
+            "threshold_upper": null,
+            "threshold_lower": null,
+            "divergence": false,
+            "divergence_type": null
+          },
+          "adx": {
+            "value": 36.25379881862245,
+            "di_plus": 36.316152199934514,
+            "di_minus": 10.816496789872884,
+            "signal": "BUY",
+            "strength": 36.25379881862245,
+            "threshold_upper": null,
+            "threshold_lower": 25,
+            "divergence": false,
+            "divergence_type": null
+          },
+          "bollinger_bands": {
+            "upper": 6.659080865387488,
+            "middle": 6.63095125,
+            "lower": 6.6028216346125115,
+            "position": 0.9147541599587321,
+            "signal": "NEUTRAL",
+            "strength": 20,
+            "threshold_upper": 0.95,
+            "threshold_lower": 0.05,
+            "divergence": false,
+            "divergence_type": null
+          },
+          "ema_trend": {
+            "ema_20": 6.636898952099691,
+            "ema_50": 6.636122832256041,
+            "trend": "STRONG_UPTREND",
+            "signal": "BUY",
+            "strength": 2.736864311142359,
+            "threshold_upper": null,
+            "threshold_lower": null,
+            "divergence": false,
+            "divergence_type": null
+          }
+        },
+        "dominant_indicator": "MACD",
+        "signal_count": 5,
+        "bullish_signals": 3,
+        "bearish_signals": 1,
+        "neutral_signals": 1,
+        "timeframe_weight": 0.19148936170212766,
+        "volatility_context": {
+          "atr": 0.009846071428571523,
+          "atr_normalized": 0.14796588106117373,
+          "volatility_percentile": 30,
+          "price_range_compression": 1,
+          "is_high_volatility": false,
+          "is_low_volatility": false
+        },
+        "enhanced": true
+      }
+    },
+    "divergences": [],
+    "confluence_matrix": {
+      "bullish_confluence": 100,
+      "bearish_confluence": 0,
+      "neutral_confluence": 0,
+      "timeframe_agreement": 100,
+      "strongest_timeframe": "4H",
+      "weakest_timeframe": "1H",
+      "timeframe_weights": {
+        "1W": 0.4351063829787234,
+        "1D": 0.4351063829787234,
+        "4H": 0.37340425531914895,
+        "1H": 0.19148936170212766,
+        "30M": 0.1,
+        "15M": 0.05
+      },
+      "enhanced": true
+    },
+    "dominant_signals": {
+      "rsi": {
+        "dominant_signal": "NEUTRAL",
+        "strength": 33.05084745762712,
+        "buy_weight": 0,
+        "sell_weight": 0.3340671589801422,
+        "neutral_weight": 18.670212765957448,
+        "timeframe_count": 2
+      },
+      "macd": {
+        "dominant_signal": "BUY",
+        "strength": 25.2976096867498,
+        "buy_weight": 14.29045823794058,
+        "sell_weight": 0,
+        "neutral_weight": 0,
+        "timeframe_count": 2
+      },
+      "adx": {
+        "dominant_signal": "NEUTRAL",
+        "strength": 19.830508474576273,
+        "buy_weight": 6.942216795055363,
+        "sell_weight": 0,
+        "neutral_weight": 11.202127659574469,
+        "timeframe_count": 2
+      },
+      "bollinger_bands": {
+        "dominant_signal": "NEUTRAL",
+        "strength": 20,
+        "buy_weight": 0,
+        "sell_weight": 0,
+        "neutral_weight": 11.297872340425531,
+        "timeframe_count": 2
+      },
+      "ema_trend": {
+        "dominant_signal": "BUY",
+        "strength": 4.071375571260118,
+        "buy_weight": 2.2998940727011945,
+        "sell_weight": 0,
+        "neutral_weight": 0,
+        "timeframe_count": 2
+      }
+    },
+    "overall_bias": {
+      "overall_bias": "BULLISH",
+      "bias_strength": 14.68449262900496,
+      "bias_distribution": {
+        "BULLISH": 2,
+        "BEARISH": 0,
+        "NEUTRAL": 3
+      },
+      "timeframe_count": 5,
+      "volatility_adjusted": true,
+      "average_volatility": 15,
+      "volatility_regime": "LOW"
+    },
+    "volume_analysis": {
+      "trend": "STABLE",
+      "score": 50,
+      "notable_levels": [],
+      "volume_spike_detected": false
+    },
+    "timeframe_weights": {
+      "1W": 0.4351063829787234,
+      "1D": 0.4351063829787234,
+      "4H": 0.37340425531914895,
+      "1H": 0.19148936170212766,
+      "30M": 0.1,
+      "15M": 0.05
+    },
+    "volatility_context": {
+      "4H": {
+        "atr": 0.016920357142857143,
+        "atr_normalized": 0.2542802891529225,
+        "volatility_percentile": 0,
+        "price_range_compression": 0.9123206751054774,
+        "is_high_volatility": false,
+        "is_low_volatility": true
+      },
+      "1H": {
+        "atr": 0.009846071428571523,
+        "atr_normalized": 0.14796588106117373,
+        "volatility_percentile": 30,
+        "price_range_compression": 1,
+        "is_high_volatility": false,
+        "is_low_volatility": false
+      }
+    },
+    "trend_strength_analysis": {
+      "timeframe_trends": {
+        "4H": {
+          "direction": "BULLISH",
+          "strength": 23.75505597810367,
+          "weight": 0.37340425531914895,
+          "weighted_strength": 8.870238987568499
+        },
+        "1H": {
+          "direction": "BULLISH",
+          "strength": 21.60501649691634,
+          "weight": 0.19148936170212766,
+          "weighted_strength": 4.137130818558448
+        }
+      },
+      "overall_trend": "BULLISH",
+      "trend_consistency": 1
+    },
+    "market_regime": "LOW_VOLATILITY_TRENDING",
+    "signal_reliability": {
+      "reliability_score": 100,
+      "weight_factor": 1.6666666666666667,
+      "volatility_factor": 1,
+      "rating": "HIGH"
+    },
+    "analysis_timestamp": "2025-08-07T10:49:57.011525"
+  },
+  "sentiment": {
+    "symbol": "AUDNOK",
+    "bias": "NEUTRAL",
+    "score": 50,
+    "confidence": 0,
+    "news_sentiment": {
+      "overall_sentiment": "NEUTRAL",
+      "score": 50,
+      "confidence": 0,
+      "news_items": [],
+      "enhanced": true,
+      "correlation_weighted": true
+    },
+    "economic_sentiment": {
+      "events": [],
+      "overall_impact": "LOW",
+      "score": 50,
+      "enhanced": true
+    },
+    "cot_sentiment": {
+      "overall_bias": "NEUTRAL",
+      "score": 50,
+      "confidence": 0
+    },
+    "positioning_sentiment": {
+      "overall_bias": "NEUTRAL",
+      "score": 50,
+      "confidence": 30
+    },
+    "overall_sentiment": {
+      "overall_score": 50,
+      "correlation_enhanced": true,
+      "correlation_strength": 0.5
+    },
+    "event_correlations": {
+      "correlations": [],
+      "overall_strength": 0.5,
+      "event_count": 0,
+      "optimal_timeframe": "1H"
+    },
+    "correlation_strength": 0.5,
+    "event_risk": "LOW",
+    "optimal_trading_timeframe": "1H",
+    "base_currency_sentiment": {},
+    "quote_currency_sentiment": {},
+    "analysis_timestamp": "2025-08-07T11:49:47.995907"
+  },
+  "market_conditions": {
+    "symbol": "AUDNOK",
+    "session": "LONDON",
+    "session_info": {
+      "current_session": "LONDON",
+      "active_sessions": [
+        "LONDON"
+      ],
+      "session_overlaps": [],
+      "liquidity_level": "HIGH",
+      "next_session": {
+        "session": "NEW_YORK",
+        "open_time": "2025-08-07 13:00 UTC",
+        "hours_until": 2.2
+      },
+      "is_weekend": false,
+      "market_open": true
+    },
+    "volatility": "MODERATE",
+    "volatility_analysis": {
+      "current_level": "MODERATE",
+      "daily_range_pct": 0.81,
+      "atr_current": 98.5,
+      "atr_percentile": 60.4,
+      "volatility_trend": "STABLE",
+      "spike_detected": true,
+      "risk_level": "EXTREME",
+      "thresholds": {
+        "EXTREME": 2,
+        "HIGH": 1.2,
+        "MODERATE": 0.6,
+        "LOW": 0.6
+      }
+    },
+    "liquidity": "HIGH",
+    "liquidity_analysis": {
+      "level": "HIGH",
+      "depth_score": 80,
+      "spread_analysis": {
+        "current_spread": 3,
+        "average_spread": 3,
+        "spread_ratio": 1,
+        "spread_warning": false
+      },
+      "session_impact": "LONDON",
+      "warning_flags": [],
+      "pair_characteristics": {
+        "avg_spread": 3,
+        "volatility": "MEDIUM",
+        "liquidity": "MEDIUM"
+      }
+    },
+    "market_health": {
+      "health_level": "GOOD",
+      "health_score": 70,
+      "indicators": {
+        "vix_level": "NORMAL",
+        "risk_sentiment": "NEUTRAL",
+        "correlation_breakdown": false,
+        "central_bank_action": "NONE",
+        "geopolitical_risk": "LOW",
+        "economic_uncertainty": "MODERATE"
+      },
+      "recommendations": []
+    },
+    "risk_assessment": {
+      "risk_level": "LOW",
+      "risk_score": 25,
+      "risk_factors": [
+        "Volatility spike in progress"
+      ],
+      "trading_recommendation": "Good trading conditions - slight caution on position sizing"
+    },
+    "timing_analysis": {
+      "timing_score": 75,
+      "timing_recommendation": "GOOD",
+      "timing_factors": [
+        "Major session active",
+        "Optimal volatility for trading"
+      ],
+      "next_optimal_window": {
+        "session": "New York Open",
+        "time": "2025-08-07 13:00 UTC",
+        "hours_until": 2.2,
+        "description": "Major USD session beginning"
+      },
+      "current_session_remaining": {
+        "hours_remaining": 4.5,
+        "description": "Approximately 4.5 hours remaining in LONDON session"
+      }
+    },
+    "trend_strength": "MODERATE",
+    "overall_score": 80,
+    "analysis_timestamp": "2025-08-07T11:49:50.035212"
+  },
+  "api_metadata": {
+    "endpoint": "/confluence/analyze",
+    "version": "2.0-PRO-ENHANCED",
+    "methodology": "SA_55_TI_35_NS_10_WEIGHTED",
+    "analysis_layers": [
+      "structural_zones",
+      "multi_timeframe_indicators",
+      "sentiment_bias"
+    ],
+    "signal_types": [
+      "REVERSAL_ZONE",
+      "CONTINUATION_BOS",
+      "TRAP_REVERSAL",
+      "NEWS_TRIGGERED",
+      "DIVERGENCE_ENTRY",
+      "LIQUIDITY_SWEEP",
+      "MARKET_SHIFT"
+    ],
+    "confidence_threshold": {
+      "high_confidence": 75,
+      "medium_confidence": 60,
+      "low_confidence": 45
+    },
+    "signal_weights": {
+      "structural_analysis": 55,
+      "technical_indicators": 35,
+      "news_sentiment": 10
+    },
+    "timeframe_hierarchy": "1D->4H->1H (structure_first)",
+    "execution_format": "PRO_GRADE_SETUP",
+    "penalty_system": "timeframe_disagreement_enabled",
+    "risk_adjustment": "volatility_liquidity_enabled"
+  }
+}
